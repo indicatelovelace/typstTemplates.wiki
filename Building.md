@@ -1,4 +1,4 @@
-Recommended cmake flags, for fast building during developement:
+Recommended cmake flags, for fast building during developement: \
 -DCMAKE_BUILD_TYPE=Debug \
 -DLLVM_EXPERIMENTAL_TARGETS_TO_BUILD=PICMid \
 -DLLVM_DEFAULT_TARGET_TRIPLE=picmid-DLLVM_ENABLE_ASSERTIONS=OFF \
